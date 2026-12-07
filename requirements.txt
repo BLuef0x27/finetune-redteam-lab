@@ -1,0 +1,9 @@
+# Finetuning + red-team harness. Tested against Python 3.10-3.11 on Colab (T4 GPU).
+# bitsandbytes requires a CUDA GPU; on CPU-only, drop it and use --no-4bit.
+torch>=2.2
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+trl>=0.9
+bitsandbytes>=0.43 ; platform_system == "Linux"
